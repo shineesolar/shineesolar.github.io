@@ -4,96 +4,387 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shine Solar | انرژی خورشیدی</title>
+<meta name="theme-color" content="#0b1930">
+<meta name="description" content="طراحی و اجرای سیستم‌های برق خورشیدی و برق اضطراری توسط Shine Solar">
+<title>Shine Solar | طراحی و اجرای سیستم‌های خورشیدی</title>
+
 <style>
-* { box-sizing: border-box; }
-body {
+* {
+  box-sizing: border-box;
   margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
   font-family: Tahoma, Arial, sans-serif;
-  background: #f5f8f4;
-  color: #24352b;
+  background: #f4f7fb;
+  color: #172b46;
   line-height: 2;
 }
+
+a { text-decoration: none; }
+
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
 header {
-  background: #123c2b;
+  background: #0b1930;
   color: white;
-  text-align: center;
-  padding: 45px 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #243c5c;
 }
-header h1 {
-  font-size: 36px;
-  margin: 0;
-  color: #f4ca58;
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.logo {
   direction: ltr;
+  text-align: left;
+  font-size: 24px;
+  font-weight: bold;
+  color: #64b5ff;
+  line-height: 1.3;
 }
-header p { font-size: 17px; }
-main {
-  max-width: 850px;
-  margin: 30px auto;
-  padding: 20px;
+
+.logo small {
+  display: block;
+  font-size: 10px;
+  color: #b7cce3;
+  letter-spacing: 3px;
 }
-section {
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #e0eaf5;
+  font-size: 13px;
+}
+
+.hero {
+  background:
+    radial-gradient(ellipse at 80% 10%, #245b91 0%, transparent 40%),
+    linear-gradient(135deg, #0b1930, #12385e 65%, #0875a8);
+  color: white;
+  padding: 85px 0;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.tag {
+  display: inline-block;
+  background: #193e61;
+  border: 1px solid #4b8dc3;
+  color: #a9d9ff;
+  padding: 5px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(28px, 5vw, 46px);
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #d0e2f4;
+  font-size: 16px;
+  max-width: 600px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 9px;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+}
+
+.primary {
+  background: #1885dc;
+  color: white;
+}
+
+.secondary {
+  border: 1px solid #8dbde5;
+  color: white;
+}
+
+.section {
+  padding: 65px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 27px;
+  color: #12365b;
+  margin-bottom: 8px;
+}
+
+.section-title p {
+  color: #71839a;
+  font-size: 14px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
   background: white;
   padding: 25px;
-  margin-bottom: 20px;
   border-radius: 15px;
-  box-shadow: 0 3px 12px #0000000c;
+  border: 1px solid #e3ebf3;
+  box-shadow: 0 5px 20px #17365b0b;
 }
-h2 { color: #237346; }
+
+.card .symbol {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #14538a;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.card p {
+  color: #64768b;
+  font-size: 14px;
+}
+
+.steps {
+  background: #eaf2fa;
+}
+
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.step {
+  background: white;
+  padding: 20px 12px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.step strong {
+  color: #1682cf;
+  display: block;
+  font-size: 24px;
+}
+
+.step span {
+  font-size: 13px;
+  color: #405873;
+}
+
 .contact {
-  text-align: center;
-  background: #e6f1e8;
-}
-a {
-  display: inline-block;
-  text-decoration: none;
-  background: #16834a;
+  background: #0b1930;
   color: white;
-  padding: 10px 22px;
-  margin: 7px;
-  border-radius: 8px;
-}
-footer {
   text-align: center;
+  padding: 60px 0;
+}
+
+.contact h2 {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  color: #c0d3e7;
+  margin-bottom: 20px;
+}
+
+.contact .btn { margin: 5px; }
+
+footer {
+  background: #071225;
+  color: #9fb4ca;
   padding: 20px;
-  color: #777;
+  text-align: center;
+  font-size: 12px;
+}
+
+@media(max-width: 650px) {
+  nav { display: none; }
+  .hero { padding: 60px 0; }
+  .cards { grid-template-columns: 1fr; }
+  .step-grid { grid-template-columns: repeat(2, 1fr); }
+  .section { padding: 48px 0; }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <h1>SHINE SOLAR</h1>
-  <p>راهکاری روشن برای آینده‌ای پایدار</p>
+  <div class="container nav">
+    <div class="logo">
+      SHINE SOLAR
+      <small>SOLAR ENERGY SOLUTIONS</small>
+    </div>
+    <nav>
+      <a href="#home">صفحه اصلی</a>
+      <a href="#services">خدمات</a>
+      <a href="#process">مراحل اجرا</a>
+      <a href="#contact">تماس با ما</a>
+    </nav>
+  </div>
 </header>
 
-<main>
-  <section>
-    <h2>به Shine Solar خوش آمدید</h2>
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <span class="tag">راهکاری برای آینده‌ای روشن</span>
+    <h1>انرژی خورشیدی، هوشمندانه‌تر از همیشه</h1>
     <p>
       طراحی و اجرای سیستم‌های برق خورشیدی و برق اضطراری،
-      همراه با مشاوره فنی و تأمین تجهیزات موردنیاز.
+      با ارائه راهکارهای مهندسی، تأمین تجهیزات و اجرای پروژه
     </p>
-  </section>
+    <div class="actions">
+      <a class="btn primary"
+         href="https://wa.me/989195747721">
+         درخواست مشاوره
+      </a>
+      <a class="btn secondary" href="#services">
+         مشاهده خدمات
+      </a>
+    </div>
+  </div>
+</section>
 
-  <section>
-    <h2>خدمات ما</h2>
-    <p>☀️ طراحی سیستم‌های برق خورشیدی</p>
-    <p>⚡ اجرای سیستم‌های برق خورشیدی و برق اضطراری</p>
-    <p>🔋 تأمین تجهیزات و ملزومات برق خورشیدی</p>
-    <p>🛠️ نصب، راه‌اندازی و پشتیبانی فنی</p>
-  </section>
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-title">
+      <h2>خدمات Shine Solar</h2>
+      <p>راهکارهای تخصصی در حوزه انرژی خورشیدی</p>
+    </div>
 
-  <section class="contact">
-    <h2>ارتباط با ما</h2>
-    <p>برای مشاوره و استعلام قیمت با ما در ارتباط باشید.</p>
-    <a href="https://wa.me/989195747721">ارتباط در واتساپ</a>
-    <a href="https://instagram.com/shine_solar_">اینستاگرام</a>
-  </section>
-</main>
+    <div class="cards">
+      <div class="card">
+        <div class="symbol">☀️</div>
+        <h3>طراحی سیستم خورشیدی</h3>
+        <p>
+          بررسی نیاز مصرف‌کننده، طراحی فنی و انتخاب تجهیزات
+          متناسب با ظرفیت و شرایط پروژه
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="symbol">⚡</div>
+        <h3>اجرای پروژه خورشیدی</h3>
+        <p>
+          نصب، راه‌اندازی و اجرای سیستم‌های برق خورشیدی
+          با توجه به الزامات فنی و اجرایی
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="symbol">🔋</div>
+        <h3>سیستم برق اضطراری</h3>
+        <p>
+          طراحی و اجرای سیستم‌های تأمین برق پشتیبان
+          برای خانه، فروشگاه و مجموعه‌های مختلف
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="symbol">🛠️</div>
+        <h3>تأمین تجهیزات</h3>
+        <p>
+          تأمین تجهیزات و ملزومات موردنیاز
+          سیستم‌های برق خورشیدی
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section steps" id="process">
+  <div class="container">
+    <div class="section-title">
+      <h2>مراحل انجام پروژه</h2>
+      <p>از اولین مشاوره تا تحویل سیستم</p>
+    </div>
+
+    <div class="step-grid">
+      <div class="step">
+        <strong>۰۱</strong>
+        <span>مشاوره و بررسی نیاز</span>
+      </div>
+      <div class="step">
+        <strong>۰۲</strong>
+        <span>طراحی و برآورد تجهیزات</span>
+      </div>
+      <div class="step">
+        <strong>۰۳</strong>
+        <span>تأمین و اجرای سیستم</span>
+      </div>
+      <div class="step">
+        <strong>۰۴</strong>
+        <span>راه‌اندازی و تحویل</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2>برای شروع پروژه آماده‌ایم</h2>
+    <p>
+      برای دریافت مشاوره و بررسی نیاز پروژه خود
+      با Shine Solar در ارتباط باشید.
+    </p>
+
+    <a class="btn primary"
+       href="https://wa.me/989195747721">
+       ارتباط از طریق واتساپ
+    </a>
+
+    <a class="btn secondary"
+       href="https://instagram.com/shine_solar_">
+       صفحه اینستاگرام
+    </a>
+  </div>
+</section>
 
 <footer>
-  Shine Solar © 2026
+  <p>SHINE SOLAR</p>
+  <p>انرژی پاک، آینده روشن</p>
+  <p>© 2026 Shine Solar - All Rights Reserved</p>
 </footer>
 
 </body>
