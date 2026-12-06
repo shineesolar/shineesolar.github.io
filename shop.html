@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>فروشگاه Shine Solar | تجهیزات برق خورشیدی</title>
   <meta name="description" content="فروش و تأمین تجهیزات برق خورشیدی، پنل، اینورتر و باتری در Shine Solar">
+
   <style>
     body {
       margin: 0;
@@ -13,28 +14,57 @@
       background: #f4f7fb;
       color: #172b4d;
     }
+
     header {
       background: #102b50;
       color: white;
       padding: 22px;
       text-align: center;
     }
+
     .container {
       max-width: 1100px;
       margin: 35px auto;
       padding: 0 18px;
     }
+
     h1, h2 { margin-top: 0; }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
     .product {
       background: white;
       border-radius: 14px;
-      padding: 24px;
-      max-width: 360px;
+      padding: 20px;
       box-shadow: 0 4px 18px rgba(0,0,0,.07);
+      box-sizing: border-box;
+      min-width: 0;
     }
-    .product h2 { color: #123b68; }
+
+    .product img {
+      width: 100%;
+      height: 230px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    .product h2 {
+      color: #123b68;
+      font-size: 19px;
+      line-height: 1.8;
+    }
+
     .product p { line-height: 2; }
-    .price { color: #087c65; font-weight: bold; }
+
+    .price {
+      color: #087c65;
+      font-weight: bold;
+    }
+
     .btn {
       display: inline-block;
       background: #087cba;
@@ -44,14 +74,28 @@
       text-decoration: none;
       margin-top: 10px;
     }
+
     .back {
       color: white;
       text-decoration: none;
       display: inline-block;
       margin-top: 12px;
     }
+
+    @media (max-width: 750px) {
+      .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 480px) {
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
+
 <body>
 
 <header>
@@ -61,52 +105,50 @@
 </header>
 
 <main class="container">
+
   <h2>محصولات خورشیدی</h2>
 
-  <div class="product">
-    <img src="jinko-640.jpg"
-     alt="پنل خورشیدی Jinko 640W"
-     style="width:100%; height:230px; object-fit:contain; margin-bottom:15px;">
-    <h2>پنل خورشیدی Jinko Solar 640W</h2>
-    <p>
-      توان نامی: 640 وات<br>
-      نوع سلول: مونوکریستال<br>
-      فناوری: دوطرفه (Bifacial)
-    </p>
-    <p class="price">قیمت: استعلام</p>
-    <a class="btn" href="sms:+989195747721?body=سلام، برای استعلام قیمت و موجودی پنل خورشیدی Jinko 640W درخواست دارم.">استعلام قیمت</a>
-    
-  <div class="product">
-    <img src="growatt-spf6000.jpg"
-         alt="اینورتر خورشیدی Growatt SPF 6000 ES Plus"
-         style="width:100%; height:230px; object-fit:contain; margin-bottom:15px;">
-    <h2>اینورتر خورشیدی Growatt SPF 6000 ES Plus</h2>
-    <p>
-      برند: Growatt<br>
-      مدل: SPF 6000 ES Plus<br>
-      نوع: اینورتر مستقل از شبکه (Off-Grid)
-    </p>
-    <p class="price">قیمت: استعلام</p>
-    <a class="btn" href="sms:+989195747721?body=سلام، برای استعلام قیمت اینورتر Growatt SPF 6000 ES Plus درخواست دارم.">استعلام قیمت</a>
-  </div>
+  <div class="products-grid">
 
-  <div class="product">
-    <img src="hope5.jpg"
-         alt="باتری لیتیومی Growatt Hope 5.0L-B1"
-         style="width:100%; height:230px; object-fit:contain; margin-bottom:15px;">
-    <h2>باتری لیتیومی Growatt Hope 5.0L-B1</h2>
-    <p>
-      برند: Growatt<br>
-      ظرفیت اسمی: 5.12 کیلووات‌ساعت<br>
-      نوع باتری: لیتیومی
-    </p>
-    <p class="price">قیمت: استعلام</p>
-    <a class="btn" href="sms:+989195747721?body=سلام، برای استعلام قیمت باتری Growatt Hope 5.0L-B1 درخواست دارم.">استعلام قیمت</a>
-  </div>
+    <div class="product">
+      <img src="jinko-640.jpg" alt="پنل خورشیدی Jinko 640W">
+      <h2>پنل خورشیدی Jinko Solar 640W</h2>
+      <p>
+        توان نامی: 640 وات<br>
+        نوع سلول: مونوکریستال<br>
+        فناوری: دوطرفه (Bifacial)
+      </p>
+      <p class="price">قیمت: استعلام</p>
+      <a class="btn" href="sms:+989195747721?body=سلام، برای استعلام قیمت پنل خورشیدی Jinko 640W درخواست دارم.">استعلام قیمت</a>
+    </div>
+
+    <div class="product">
+      <img src="growatt-spf6000.jpg" alt="اینورتر خورشیدی Growatt SPF 6000 ES Plus">
+      <h2>اینورتر خورشیدی Growatt SPF 6000 ES Plus</h2>
+      <p>
+        برند: Growatt<br>
+        مدل: SPF 6000 ES Plus<br>
+        نوع: اینورتر مستقل از شبکه (Off-Grid)
+      </p>
+      <p class="price">قیمت: استعلام</p>
+      <a class="btn" href="sms:+989195747721?body=سلام، برای استعلام قیمت اینورتر Growatt SPF 6000 ES Plus درخواست دارم.">استعلام قیمت</a>
+    </div>
+
+    <div class="product">
+      <img src="hope5.jpg" alt="باتری لیتیومی Growatt Hope 5.0L-B1">
+      <h2>باتری لیتیومی Growatt Hope 5.0L-B1</h2>
+      <p>
+        برند: Growatt<br>
+        ظرفیت اسمی: 5.12 کیلووات‌ساعت<br>
+        نوع باتری: لیتیومی
+      </p>
+      <p class="price">قیمت: استعلام</p>
+      <a class="btn" href="sms:+989195747721?body=سلام، برای استعلام قیمت باتری Growatt Hope 5.0L-B1 درخواست دارم.">استعلام قیمت</a>
+    </div>
 
   </div>
+
 </main>
 
 </body>
 </html>
-
