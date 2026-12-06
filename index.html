@@ -248,13 +248,27 @@ footer {
   font-size: 12px;
 }
 
+
+  
 @media(max-width: 650px) {
-  nav { display: none; }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
   .hero { padding: 60px 0; }
   .cards { grid-template-columns: 1fr; }
   .step-grid { grid-template-columns: repeat(2, 1fr); }
   .section { padding: 48px 0; }
 }
+
 </style>
 </head>
 
