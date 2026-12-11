@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>نمونه سوالات فنی حرفه ای صلاحیت اجرا و نصب پنل های خورشیدی | Shine Solar</title>
+
+<meta name="description" content="دانلود نمونه سوالات فنی حرفه ای صلاحیت اجرا و نصب پنل های خورشیدی به صورت PDF. منابع آموزشی انرژی خورشیدی در Shine Solar.">
+
+<style>
+body {
+  font-family: Tahoma, Arial;
+  background: #f4f7fb;
+  color: #172b46;
+  margin: 0;
+  line-height: 2;
+}
+header {
+  background: #0b1930;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+.container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 20px;
+}
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #17365b12;
+}
+h1 { color: #14538a; font-size: 25px; }
+.btn {
+  display: inline-block;
+  background: #1885dc;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+footer {
+  text-align: center;
+  background: #071225;
+  color: white;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>SHINE SOLAR</h2>
+<p>آموزش و منابع تخصصی انرژی خورشیدی</p>
+</header>
+
+<div class="container">
+<div class="card">
+
+<h1>نمونه سوالات فنی حرفه ای صلاحیت اجرا و نصب پنل های خورشیدی</h1>
+
+<p>
+در این بخش می‌توانید فایل نمونه سوالات آزمون فنی و حرفه‌ای
+صلاحیت اجرا و نصب پنل‌های خورشیدی را دریافت کنید.
+</p>
+
+<p>
+این منبع برای علاقه‌مندان، هنرجویان و فعالان حوزه انرژی خورشیدی
+تهیه شده است.
+</p>
+
+<a class="btn"
+href="solar-exam-questions.pdf"
+download>
+دانلود نمونه سوالات PDF
+</a>
+
+</div>
+</div>
+
+<footer>
+SHINE SOLAR | انرژی پاک، آینده روشن
+</footer>
+
+</body>
+</html>
